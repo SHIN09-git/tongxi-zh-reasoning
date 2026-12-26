@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# SPDX-License-Identifier: LicenseRef-SHIN09-Research-1.0
 """Score Tongxi's public Chinese reasoning development set. No network or model required."""
 from __future__ import annotations
 
