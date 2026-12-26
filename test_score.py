@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-SHIN09-Research-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
 import hashlib
 import json
 from pathlib import Path

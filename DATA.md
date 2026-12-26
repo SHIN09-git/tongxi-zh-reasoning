@@ -25,4 +25,4 @@
 
 ## 引用与版本
 
-建议引用为 SHIN09-git（2026），《同席 · 中文推理评测集》，v2.0.0，https://github.com/SHIN09-git/tongxi-zh-reasoning 。比较不同上下文策略时，请说明模型版本、可见记录、是否给出全案、选择方法与漏答数。
+建议引用为 SHIN09-git（2026），《同席 · 中文推理评测集》，v2.1.0，https://github.com/SHIN09-git/tongxi-zh-reasoning 。比较不同上下文策略时，请说明模型版本、可见记录、是否给出全案、选择方法与漏答数。

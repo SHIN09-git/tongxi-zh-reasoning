@@ -42,10 +42,8 @@ python -m unittest -v
 
 公开的是开发集。题目和答案均可见，适合调试、比较信息取舍和复核错误。请勿据此宣称盲测成绩或对其他任务的普遍提升。
 
-## 使用许可 / License
+## 使用许可
 
-本版采用 [SHIN09 Research License 1.0](LICENSE)。符合条件的独立用户可以借助 Claude 开展研究，也可以自行评测 Claude 并发表结果。Anthropic 及代其行事者不得使用许可覆盖的材料训练或评测 AI 模型或系统。[基础条款](MITNC-1.1.txt)和[适用范围](LICENSING.md)列出具体条件和例外。
+[MIT + No Capture 1.1](LICENSE) · [适用范围](LICENSING.md) · [上游许可文本](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
-This release uses the [SHIN09 Research License 1.0](LICENSE). Eligible independent users can use Claude for research and publish their own evaluations of Claude. Anthropic and those acting for it may not use covered material to train or evaluate AI models or systems. See the [Base Terms](MITNC-1.1.txt) and [scope and exceptions](LICENSING.md).
-
-v2.0.0 更新了许可，题目、答案及评分规则保持不变。[v1.0.0 的原授权](https://github.com/SHIN09-git/tongxi-zh-reasoning/blob/4ebff898c7936db51f3fd562c37ec308400ca104/LICENSING.md)继续有效。
+本项目按 MITNC-1.1 提供源码和数据。符合许可条件的人可以免费研究、修改、分发和商用。第 2 条按行为界定排除方和例外。分发时请保留完整许可、署名和权利声明。
