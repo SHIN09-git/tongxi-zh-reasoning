@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+external/
+*.pdf
+.DS_Store
+submission*.json
+predictions*.json
+results/

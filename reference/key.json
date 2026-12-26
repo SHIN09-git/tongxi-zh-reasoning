@@ -1,0 +1,408 @@
+{
+  "TX01-01": {
+    "answer": "D",
+    "evidence": [
+      3,
+      9
+    ]
+  },
+  "TX01-02": {
+    "answer": "A",
+    "evidence": [
+      4,
+      22
+    ]
+  },
+  "TX01-03": {
+    "answer": "B",
+    "evidence": [
+      10,
+      12,
+      15
+    ]
+  },
+  "TX01-04": {
+    "answer": "A",
+    "evidence": [
+      17
+    ]
+  },
+  "TX01-05": {
+    "answer": "C",
+    "evidence": [
+      28
+    ]
+  },
+  "TX01-06": {
+    "answer": "D",
+    "evidence": [
+      32,
+      33
+    ]
+  },
+  "TX01-07": {
+    "answer": "D",
+    "evidence": [
+      35
+    ]
+  },
+  "TX01-08": {
+    "answer": "A",
+    "evidence": [
+      38,
+      39
+    ]
+  },
+  "TX01-09": {
+    "answer": "B",
+    "evidence": [
+      29,
+      40
+    ]
+  },
+  "TX01-10": {
+    "answer": "D",
+    "evidence": [
+      43
+    ]
+  },
+  "TX02-01": {
+    "answer": "B",
+    "evidence": [
+      2,
+      3
+    ]
+  },
+  "TX02-02": {
+    "answer": "C",
+    "evidence": [
+      4,
+      6,
+      7
+    ]
+  },
+  "TX02-03": {
+    "answer": "B",
+    "evidence": [
+      3,
+      12
+    ]
+  },
+  "TX02-04": {
+    "answer": "B",
+    "evidence": [
+      15,
+      17,
+      18
+    ]
+  },
+  "TX02-05": {
+    "answer": "C",
+    "evidence": [
+      1
+    ]
+  },
+  "TX02-06": {
+    "answer": "B",
+    "evidence": [
+      10
+    ]
+  },
+  "TX02-07": {
+    "answer": "D",
+    "evidence": [
+      19
+    ]
+  },
+  "TX02-08": {
+    "answer": "D",
+    "evidence": [
+      23,
+      25
+    ]
+  },
+  "TX02-09": {
+    "answer": "A",
+    "evidence": [
+      37
+    ]
+  },
+  "TX02-10": {
+    "answer": "A",
+    "evidence": [
+      3,
+      41
+    ]
+  },
+  "TX03-01": {
+    "answer": "A",
+    "evidence": [
+      1,
+      2
+    ]
+  },
+  "TX03-02": {
+    "answer": "C",
+    "evidence": [
+      9
+    ]
+  },
+  "TX03-03": {
+    "answer": "C",
+    "evidence": [
+      18,
+      19
+    ]
+  },
+  "TX03-04": {
+    "answer": "C",
+    "evidence": [
+      23,
+      24
+    ]
+  },
+  "TX03-05": {
+    "answer": "C",
+    "evidence": [
+      25
+    ]
+  },
+  "TX03-06": {
+    "answer": "D",
+    "evidence": [
+      26,
+      30
+    ]
+  },
+  "TX03-07": {
+    "answer": "A",
+    "evidence": [
+      31,
+      35
+    ]
+  },
+  "TX03-08": {
+    "answer": "B",
+    "evidence": [
+      35,
+      38
+    ]
+  },
+  "TX03-09": {
+    "answer": "B",
+    "evidence": [
+      41
+    ]
+  },
+  "TX03-10": {
+    "answer": "B",
+    "evidence": [
+      42,
+      43
+    ]
+  },
+  "TX04-01": {
+    "answer": "D",
+    "evidence": [
+      1,
+      2
+    ]
+  },
+  "TX04-02": {
+    "answer": "D",
+    "evidence": [
+      3,
+      4,
+      5
+    ]
+  },
+  "TX04-03": {
+    "answer": "D",
+    "evidence": [
+      11,
+      18
+    ]
+  },
+  "TX04-04": {
+    "answer": "A",
+    "evidence": [
+      19,
+      20,
+      21
+    ]
+  },
+  "TX04-05": {
+    "answer": "A",
+    "evidence": [
+      20
+    ]
+  },
+  "TX04-06": {
+    "answer": "B",
+    "evidence": [
+      22
+    ]
+  },
+  "TX04-07": {
+    "answer": "B",
+    "evidence": [
+      30
+    ]
+  },
+  "TX04-08": {
+    "answer": "A",
+    "evidence": [
+      34
+    ]
+  },
+  "TX04-09": {
+    "answer": "D",
+    "evidence": [
+      35,
+      36
+    ]
+  },
+  "TX04-10": {
+    "answer": "D",
+    "evidence": [
+      44
+    ]
+  },
+  "TX05-01": {
+    "answer": "B",
+    "evidence": [
+      5,
+      7,
+      8,
+      13
+    ]
+  },
+  "TX05-02": {
+    "answer": "A",
+    "evidence": [
+      7
+    ]
+  },
+  "TX05-03": {
+    "answer": "A",
+    "evidence": [
+      10
+    ]
+  },
+  "TX05-04": {
+    "answer": "A",
+    "evidence": [
+      19,
+      21
+    ]
+  },
+  "TX05-05": {
+    "answer": "C",
+    "evidence": [
+      23,
+      24
+    ]
+  },
+  "TX05-06": {
+    "answer": "C",
+    "evidence": [
+      25
+    ]
+  },
+  "TX05-07": {
+    "answer": "C",
+    "evidence": [
+      32
+    ]
+  },
+  "TX05-08": {
+    "answer": "A",
+    "evidence": [
+      33,
+      37
+    ]
+  },
+  "TX05-09": {
+    "answer": "C",
+    "evidence": [
+      1,
+      36
+    ]
+  },
+  "TX05-10": {
+    "answer": "B",
+    "evidence": [
+      38,
+      44
+    ]
+  },
+  "TX06-01": {
+    "answer": "B",
+    "evidence": [
+      1,
+      2
+    ]
+  },
+  "TX06-02": {
+    "answer": "D",
+    "evidence": [
+      3
+    ]
+  },
+  "TX06-03": {
+    "answer": "A",
+    "evidence": [
+      5,
+      6
+    ]
+  },
+  "TX06-04": {
+    "answer": "D",
+    "evidence": [
+      7,
+      9,
+      43
+    ]
+  },
+  "TX06-05": {
+    "answer": "C",
+    "evidence": [
+      11,
+      13
+    ]
+  },
+  "TX06-06": {
+    "answer": "B",
+    "evidence": [
+      14,
+      22
+    ]
+  },
+  "TX06-07": {
+    "answer": "B",
+    "evidence": [
+      24,
+      27,
+      30
+    ]
+  },
+  "TX06-08": {
+    "answer": "A",
+    "evidence": [
+      33
+    ]
+  },
+  "TX06-09": {
+    "answer": "D",
+    "evidence": [
+      35,
+      37
+    ]
+  },
+  "TX06-10": {
+    "answer": "B",
+    "evidence": [
+      39
+    ]
+  }
+}
